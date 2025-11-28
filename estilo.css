@@ -1,0 +1,53 @@
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #8C8C8C;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+    color: #fff;
+}
+
+header {
+    padding: 20px;
+    background: rgba(0,0,0,0.4);
+}
+
+h1 {
+    margin: 0;
+    font-size: 2.5rem;
+    font-weight: 700;
+}
+
+.contenido {
+    max-width: 800px;
+    margin: 30px auto;
+    padding: 20px;
+}
+
+.imagen-adele {
+    width: 80%;
+    max-width: 350px;
+    border-radius: 20px;
+    box-shadow: 0 5px 15px rgba(255,255,255,0.2);
+    margin-bottom: 20px;
+}
+
+p {
+    font-size: 1.1rem;
+    line-height: 1.6;
+}
+
+.video {
+    width: 90%;
+    max-width: 600px;
+    border-radius: 15px;
+    margin-top: 20px;
+    box-shadow: 0 5px 10px rgba(255, 255, 255, 0.2);
+}
+
+footer {
+    margin-top: 40px;
+    padding: 15px;
+    background: rgba(0,0,0,0.3);
+    font-size: 0.9rem;
+}
